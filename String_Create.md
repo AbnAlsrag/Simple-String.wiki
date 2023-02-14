@@ -1,1 +1,1 @@
-a
+`String str = String_Create("example");`
